@@ -1,0 +1,13 @@
+```gitignore
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+*.bin
+*.xml
+.vscode/
+.idea/
+build/
+dist/
+*.zip
+*.tar.gz
