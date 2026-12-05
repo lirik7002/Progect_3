@@ -1,11 +1,11 @@
 """Тесты интерпретатора: xor и память."""
 from src.interpreter import Machine
+from src.assembler import to_ir, encode
 
 
 def test_load_and_xor() -> None:
+    """Проверить выполнение команд load и xor."""
     m = Machine()
-    # Ручная загрузка: load 0, 5; load 1, 3; xor 0, 1, 2
-    from src.assembler import to_ir, encode
     prog = b''
     prog += encode(to_ir({'mnem': 'load', 'args': [0, 5]}))
     prog += encode(to_ir({'mnem': 'load', 'args': [1, 3]}))
